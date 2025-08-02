@@ -1,0 +1,28 @@
+.buttonSwitch {
+  background-color: greenyellow;
+  border-radius: 5px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  color: #3a3939;
+  margin: 20px;
+  padding: 10px;
+  transition: all 0.3s ease;
+  max-width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1), 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+.buttonSwitch:hover {
+  background-color: #b0ff57;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2), 0 6px 20px rgba(0, 0, 0, 0.19);
+  transform: translateY(-2px);
+}
+img {
+  width: 20px;
+  margin-right: 10px;
+}
